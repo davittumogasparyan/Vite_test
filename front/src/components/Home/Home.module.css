@@ -1,0 +1,30 @@
+h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.2rem;
+  color: #333;
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+}
+
+ol {
+  list-style-type: decimal;
+  padding-left: 40px;
+  max-width: 600px;
+  margin: 0 auto;
+  color: #444;
+  font-family: 'Inter', sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+li {
+  margin-bottom: 10px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+li:hover {
+  color: #0078ff;
+  transform: translateX(4px);
+}
